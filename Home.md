@@ -1,4 +1,4 @@
-# Welcome to the BaeWynCouriersApp wiki!
+# Welcome to the BaeWynCouriers App wiki!
 
 ## Introduction
 
