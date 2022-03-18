@@ -2,19 +2,27 @@
 
 ## Introduction
 
-The BaeWynCourier App has been designed in accordance with the requirements provided by the company BaeWyn Couriers. The business requires the ability to manage their clients, both contracted and non-contracted. Deliveries for these clients can be created and maintained. A client that has a contract pays the business £50 a month. Deliveries for contracted clients each cost £2.50 while non-contracted clients pay £10. Reports on various statistics regarding clients, deliveries and their monetary values can be generated.
+The BaeWynCourier App has been designed in accordance with the requirements provided by the company BaeWyn Couriers. The business requires the ability to manage their clients, both contracted and non-contracted. Deliveries for these clients can be created and maintained. A client that has a contract pays the business £50 a month. Deliveries for contracted clients each cost £2.50 while non-contracted clients pay £10. Reports on various statistics regarding clients, deliveries and their monetary values can be generated. This is a WinForms application written in C# and connects to a SQL server database file located in separate solution. 
 
-## User Access
+## Access Levels
 
-This is a WinForms application written in C# and connects to a SQL server database file located in separate solution. The app was built was access levels predetermined by the requirements, these access levels and their associated roles are as follows:
-•	Owner/Manager – Access Level: 1
-•	Admin – Access Level: 2
-•	Logistics Coordinator – Access Level: 3
-•	Courier – Access Level: 4
+Certain features within this app are accessible only to users of a particular role. The app was built was access levels predetermined by the requirements, these access levels and their associated roles are as follows:
+* Owner/Manager – Access Level: 1
+* Admin – Access Level: 2
+* Logistics Coordinator – Access Level: 3
+* Courier – Access Level: 4
 
-## App Startup
+## App Start-up
 
-On opening the app, the user will be required to enter their name and password to log in. If the inputted credentials are not valid, a message will display to inform the user of this (screenshot of message box).
-A successful login attempt will navigate the user to the initial menu form displaying all menu items the user has access to see (screenshot of menu screen for manager). The user’s name displays at the top of this form to confirm who is currently logged in. From this menu screen there is the option to exit out of the application using the ‘Exit’ button or to log out and return to the previous Login form using the ‘Logout’ button.
+On opening the app, the user will be required to enter their name and password to log in. If the inputted credentials are not valid, a message will display to inform the user of this. 
+
+# ![LoginError](https://user-images.githubusercontent.com/92300463/159077140-127a9637-0757-46ce-a8f9-e3d43deacaf0.png)
+
+A successful login attempt will navigate the user to the initial menu form displaying all menu items the user has access to see. 
+
+![MainMenu](https://user-images.githubusercontent.com/92300463/159077500-e1708312-7998-4380-af91-b202b24a8507.png)
+
+The user’s name displays at the top of this form to confirm who is currently logged in. From this menu screen there is the option to exit out of the application using the ‘Exit’ button or to log out and return to the previous Login form using the ‘Logout’ button.
+
 Clicking on a menu item expands the form to the right and displays the controls for the selected item.
 
