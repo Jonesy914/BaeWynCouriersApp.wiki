@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The BaeWynCourier App has been designed in accordance with the requirements provided by the company BaeWyn Couriers. The business requires the ability to manage their clients, both contracted and non-contracted. Deliveries for these clients can be created and maintained. A client that has a contract pays the business £50 a month. Deliveries for contracted clients each cost £2.50 while non-contracted clients pay £10. Reports on various statistics regarding clients, deliveries and their monetary values can be generated. This is a WinForms application written in C# and connects to a SQL server database file located in separate solution. 
+The BaeWynCouriers App has been designed in accordance with the requirements provided by the company BaeWyn Couriers. The business requires the ability to manage their clients, both contracted and non-contracted. Deliveries for these clients can be created and maintained. A client that has a contract pays the business £50 a month. Deliveries for contracted clients each cost £2.50 while non-contracted clients pay £10. Reports on various statistics regarding clients, deliveries and their monetary values can be generated. This is a WinForms application written in C# and connects to a SQL server database file located in separate solution. 
 
 ## Access Levels
 
