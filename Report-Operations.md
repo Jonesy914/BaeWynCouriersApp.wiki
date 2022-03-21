@@ -9,12 +9,12 @@ Manager and Admin users have access to all four reports while the Logistics Coor
 
 ## Generating Reports
 ### Courier Assignments
-The ‘Courier Assignments’ report requires the user to select a courier from the drop-down list and a day using the date time picker. Results are displayed in data grid view.
+The ‘Courier Assignments’ report requires the user to select a courier from the drop-down list and a day using the date time picker. Results are displayed in a data grid view.
 
 ![Report1](https://user-images.githubusercontent.com/92300463/159080668-6ffcd375-95f3-4ae6-bd11-10e6670b4759.png)
 
 ### Month’s Assignments
-The ‘Month’s Assignments’ report does not have any selectable options and can simply be generated using the ‘Search’ button. Results are displayed in data grid view.
+The ‘Month’s Assignments’ report does not have any selectable options and can simply be generated using the ‘Search’ button. Results are displayed in a data grid view.
 
 ![Report2](https://user-images.githubusercontent.com/92300463/159080683-2b28732a-792c-4599-953a-c8dd843b0077.png)
 
