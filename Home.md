@@ -12,6 +12,14 @@ Certain features within this app are accessible only to users of a particular ro
 * Logistics Coordinator – Access Level: 3
 * Courier – Access Level: 4
 
+## Test User Profiles
+
+Before accessing the main application the user is required to login. Test user profiles are available for every access level in order to do so. These user credentials are as follows:
+* Access Level: 1 - Name: John Smith - Password: password123
+* Access Level: 2 - Name: Samuel Jones - Password: qwerty123
+* Access Level: 3 - Name: Lucy Williams - Password: asdf123
+* Access Level: 4 - Name: Tom Evans - Password: zxcv123
+
 ## App Start-up
 
 On opening the app, the user will be required to enter their name and password to log in. If the inputted credentials are not valid, a message will display to inform the user of this. 
