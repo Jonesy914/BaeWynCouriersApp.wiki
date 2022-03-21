@@ -14,7 +14,7 @@ Certain features within this app are accessible only to users of a particular ro
 
 ## Test User Profiles
 
-Before accessing the main application the user is required to login. Test user profiles are available for every access level in order to do so. These user credentials are as follows:
+Before accessing the main application the user is required to log in. Test user profiles are available for every access level in order to do so. These user credentials are as follows:
 * Access Level: 1 - Name: John Smith - Password: password123
 * Access Level: 2 - Name: Samuel Jones - Password: qwerty123
 * Access Level: 3 - Name: Lucy Williams - Password: asdf123
